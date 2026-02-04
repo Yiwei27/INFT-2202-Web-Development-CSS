@@ -1,0 +1,12 @@
+[
+    {
+        "name": "shibin",
+        "role": "student",
+        "bio": "Learning code"
+    },
+    {
+        "name": "whatsit",
+        "role": "monster",
+        "bio": "merging worlds"
+    }
+]

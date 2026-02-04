@@ -1,0 +1,45 @@
+/* Reset some default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page base styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Header section */
+header {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Main heading */
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+/* Subtitle text */
+header p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Main content area */
+main {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    min-height: 200px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

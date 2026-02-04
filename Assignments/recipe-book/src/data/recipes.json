@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "name": "Butter Chicken",
+    "ingredients": [
+      "Chicken",
+      "Butter",
+      "Tomato puree",
+      "Cream",
+      "Garlic",
+      "Garam masala"
+    ],
+    "instructions": "Marinate chicken with spices, cook in butter, add tomato puree and cream, and simmer until rich and creamy."
+  },
+  {
+    "id": 2,
+    "name": "Paneer Tikka",
+    "ingredients": [
+      "Paneer",
+      "Yogurt",
+      "Bell peppers",
+      "Onion",
+      "Ginger-garlic paste",
+      "Spices"
+    ],
+    "instructions": "Marinate paneer and vegetables in spiced yogurt, then grill or bake until lightly charred."
+  },
+  {
+    "id": 3,
+    "name": "Masala Dosa",
+    "ingredients": [
+      "Rice",
+      "Urad dal",
+      "Potatoes",
+      "Mustard seeds",
+      "Curry leaves"
+    ],
+    "instructions": "Prepare fermented batter, spread thin on a hot pan, fill with spiced potato mixture, and serve crispy."
+  },
+  {
+    "id": 4,
+    "name": "Chicken Biryani",
+    "ingredients": [
+      "Basmati rice",
+      "Chicken",
+      "Yogurt",
+      "Fried onions",
+      "Whole spices",
+      "Saffron"
+    ],
+    "instructions": "Layer partially cooked rice with spiced chicken, seal the pot, and cook on low heat until aromatic."
+  },
+  {
+    "id": 5,
+    "name": "Chana Masala",
+    "ingredients": [
+      "Chickpeas",
+      "Tomatoes",
+      "Onion",
+      "Garlic",
+      "Cumin",
+      "Coriander"
+    ],
+    "instructions": "Cook chickpeas in a spiced tomato-onion gravy and simmer until thick and flavorful."
+  },
+  {
+    "id": 6,
+    "name": "Palak Paneer",
+    "ingredients": [
+      "Spinach",
+      "Paneer",
+      "Garlic",
+      "Onion",
+      "Cream",
+      "Spices"
+    ],
+    "instructions": "Blend cooked spinach into a smooth puree, add paneer cubes, and simmer with spices and cream."
+  }
+]
