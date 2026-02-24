@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "title": "Butter Chicken",
+    "ingredients": ["Chicken", "Butter", "Tomato puree", "Cream", "Garlic", "Garam masala"],
+    "instructions": "Marinate chicken with spices, cook in butter, add tomato puree and cream, and simmer until rich and creamy.",
+    "dateAdded": "2026-02-01"
+  },
+  {
+    "id": 2,
+    "title": "Paneer Tikka",
+    "ingredients": ["Paneer", "Yogurt", "Bell peppers", "Onion", "Ginger-garlic paste", "Spices"],
+    "instructions": "Marinate paneer and vegetables in spiced yogurt, then grill or bake until lightly charred.",
+    "dateAdded": "2026-02-02"
+  },
+  {
+    "id": 3,
+    "title": "Masala Dosa",
+    "ingredients": ["Rice", "Urad dal", "Potatoes", "Mustard seeds", "Curry leaves"],
+    "instructions": "Prepare fermented batter, spread thin on a hot pan, fill with spiced potato mixture, and serve crispy.",
+    "dateAdded": "2026-02-03"
+  },
+  {
+    "id": 4,
+    "title": "Chicken Biryani",
+    "ingredients": ["Basmati rice", "Chicken", "Yogurt", "Fried onions", "Whole spices", "Saffron"],
+    "instructions": "Layer partially cooked rice with spiced chicken, seal the pot, and cook on low heat until aromatic.",
+    "dateAdded": "2026-02-04"
+  },
+  {
+    "id": 5,
+    "title": "Chana Masala",
+    "ingredients": ["Chickpeas", "Tomatoes", "Onion", "Garlic", "Cumin", "Coriander"],
+    "instructions": "Cook chickpeas in a spiced tomato-onion gravy and simmer until thick and flavorful.",
+    "dateAdded": "2026-02-05"
+  },
+  {
+    "id": 6,
+    "title": "Palak Paneer",
+    "ingredients": ["Spinach", "Paneer", "Garlic", "Onion", "Cream", "Spices"],
+    "instructions": "Blend cooked spinach into a smooth puree, add paneer cubes, and simmer with spices and cream.",
+    "dateAdded": "2026-02-06"
+  },
+  {
+    "id": 7,
+    "title": "Spaghetti Bolognese",
+    "ingredients": ["Spaghetti", "Ground beef", "Onion", "Garlic", "Tomato sauce", "Italian seasoning"],
+    "instructions": "Brown beef with onion and garlic, add tomato sauce and seasoning, simmer, then toss with cooked spaghetti.",
+    "dateAdded": "2026-02-07"
+  },
+  {
+    "id": 8,
+    "title": "Chicken Alfredo Pasta",
+    "ingredients": ["Fettuccine", "Chicken", "Butter", "Cream", "Parmesan", "Garlic"],
+    "instructions": "Cook chicken, make a creamy garlic-Parmesan sauce, then toss with fettuccine until coated.",
+    "dateAdded": "2026-02-08"
+  },
+  {
+    "id": 9,
+    "title": "Beef Tacos",
+    "ingredients": ["Taco shells", "Ground beef", "Taco seasoning", "Lettuce", "Cheddar", "Salsa"],
+    "instructions": "Cook seasoned beef, fill shells, and top with lettuce, cheese, and salsa.",
+    "dateAdded": "2026-02-09"
+  },
+  {
+    "id": 10,
+    "title": "Margherita Pizza",
+    "ingredients": ["Pizza dough", "Tomato sauce", "Mozzarella", "Basil", "Olive oil", "Salt"],
+    "instructions": "Spread sauce on dough, add mozzarella, bake until bubbly, then top with basil and a drizzle of olive oil.",
+    "dateAdded": "2026-02-10"
+  },
+  {
+    "id": 11,
+    "title": "Classic Cheeseburger",
+    "ingredients": ["Ground beef", "Burger buns", "Cheddar", "Lettuce", "Tomato", "Pickles"],
+    "instructions": "Form patties, grill or pan-fry, melt cheese on top, then assemble on buns with toppings.",
+    "dateAdded": "2026-02-11"
+  },
+  {
+    "id": 12,
+    "title": "Caesar Salad",
+    "ingredients": ["Romaine lettuce", "Croutons", "Parmesan", "Caesar dressing", "Lemon", "Black pepper"],
+    "instructions": "Toss romaine with dressing, add croutons and Parmesan, and finish with lemon and pepper.",
+    "dateAdded": "2026-02-12"
+  },
+  {
+    "id": 13,
+    "title": "Grilled Salmon with Lemon",
+    "ingredients": ["Salmon fillets", "Lemon", "Olive oil", "Garlic", "Salt", "Black pepper"],
+    "instructions": "Season salmon, grill until flaky, and serve with lemon juice and a drizzle of olive oil.",
+    "dateAdded": "2026-02-13"
+  },
+  {
+    "id": 14,
+    "title": "Chicken Noodle Soup",
+    "ingredients": ["Chicken", "Egg noodles", "Carrots", "Celery", "Onion", "Chicken broth"],
+    "instructions": "Simmer chicken with vegetables in broth, add noodles, and cook until tender.",
+    "dateAdded": "2026-02-14"
+  },
+  {
+    "id": 15,
+    "title": "Mac and Cheese",
+    "ingredients": ["Macaroni", "Cheddar", "Milk", "Butter", "Flour", "Salt"],
+    "instructions": "Make a roux with butter and flour, whisk in milk, melt cheese, then mix with cooked macaroni.",
+    "dateAdded": "2026-02-15"
+  },
+  {
+    "id": 16,
+    "title": "Chocolate Chip Cookies",
+    "ingredients": ["Flour", "Butter", "Sugar", "Eggs", "Chocolate chips", "Baking soda"],
+    "instructions": "Cream butter and sugar, mix in eggs, fold in dry ingredients and chips, then bake until golden.",
+    "dateAdded": "2026-02-16"
+  }
+]
